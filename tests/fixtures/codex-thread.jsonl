@@ -1,0 +1,5 @@
+{"timestamp":"2026-04-05T12:00:00.000Z","type":"session_meta","payload":{"id":"codex-1","cwd":"/tmp/demo"}}
+{"timestamp":"2026-04-05T12:00:10.000Z","type":"event_msg","payload":{"type":"user_message","message":"Build the dashboard and add README documentation."}}
+{"timestamp":"2026-04-05T12:00:20.000Z","type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"I will use a shared thread store and implement draggable cards."}]}}
+{"timestamp":"2026-04-05T12:00:30.000Z","type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"git commit -m \\\"feat: add board\\\"\"}"}}
+{"timestamp":"2026-04-05T12:00:40.000Z","type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"pnpm test\"}"}}
