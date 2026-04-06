@@ -247,7 +247,7 @@ export default function App() {
       <aside className="sidebar">
         <div className="sidebar__hero">
           <p className="eyebrow">Local Supervisor</p>
-          <h1>Coder Superivor</h1>
+          <h1>Code Supervisor</h1>
           <p>Track Claude and Codex threads by project, then turn active sessions into a movable control board.</p>
         </div>
 

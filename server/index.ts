@@ -58,5 +58,5 @@ app.use((error: unknown, _req: express.Request, res: express.Response, _next: ex
 })
 
 app.listen(port, () => {
-  console.log(`coder-superivor server listening on http://localhost:${port}`)
+  console.log(`code-supervisor server listening on http://localhost:${port}`)
 })

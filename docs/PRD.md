@@ -2,7 +2,7 @@
 
 ## Overview
 
-`coder-superivor` is a local-first supervisor dashboard for browsing and summarizing `Claude` and `Codex` threads that belong to a selected project folder. It reduces thread sprawl by turning raw session logs into a navigable workspace with timeline summaries, event tracking, and a draggable multi-thread board.
+`code-supervisor` is a local-first supervisor dashboard for browsing and summarizing `Claude` and `Codex` threads that belong to a selected project folder. It reduces thread sprawl by turning raw session logs into a navigable workspace with timeline summaries, event tracking, and a draggable multi-thread board.
 
 ## Problem
 

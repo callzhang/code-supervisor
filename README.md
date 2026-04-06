@@ -1,4 +1,4 @@
-# coder-superivor
+# code-supervisor
 
 Local supervisor dashboard for `Claude` and `Codex` threads grouped by project folder.
 
